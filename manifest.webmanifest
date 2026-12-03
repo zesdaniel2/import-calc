@@ -1,0 +1,26 @@
+{
+  "name": "中国货柜到阿根廷到岸成本",
+  "short_name": "到岸成本",
+  "description": "从中国运货柜到阿根廷仓库的到岸成本计算器，含正规报关与灰柜包干对比。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f1ea",
+  "theme_color": "#1a4d47",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
